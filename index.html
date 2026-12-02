@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Ember House | Good Food. Good Mood.</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="container navbar" aria-label="Main navigation">
+        <a href="#home" class="logo" aria-label="Ember House home">
+          EMBER<span>HOUSE</span>
+        </a>
+
+        <a href="#" class="nav-btn">Book a table</a>
+
+        <input
+          type="checkbox"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-label="Toggle navigation menu"
+        />
+
+        <label for="menu-toggle" class="menu-btn" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <menu class="nav-links" aria-label="Website navigation">
+          <li><a href="#home" aria-current="page">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </menu>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <article class="container hero-content">
+          <span class="hero-label">GOOD FOOD. GOOD MOOD.</span>
+
+          <h1 id="hero-title">
+            Made with fire.<br />
+            <span>Served with love.</span>
+          </h1>
+
+          <p>
+            Good food brings people together. Come hungry, leave happy, and make
+            yourself at home.
+          </p>
+
+          <nav class="hero-buttons" aria-label="Explore Ember House">
+            <a href="#menu" class="btn btn-primary">Explore our menu</a>
+
+            <a href="#" class="btn btn-outline">Find your table</a>
+          </nav>
+        </article>
+      </section>
+
+      <section class="menu section" id="menu" aria-labelledby="menu-title">
+        <div class="container">
+          <header class="section-heading">
+            <span class="section-label">MADE FRESH, SERVED HOT</span>
+
+            <h2 id="menu-title">A little bit of <span>everything.</span></h2>
+
+            <p>Your cravings called. We answered.</p>
+          </header>
+
+          <section class="menu-grid" aria-label="Our menu">
+            <article class="menu-card">
+              <figure class="menu-image">
+                <img src="images/menu1.jpg" alt="Creamy mushroom pasta" />
+              </figure>
+
+              <section class="menu-info" aria-labelledby="dish1-title">
+                <header class="menu-title">
+                  <h3 id="dish1-title">Wild Mushroom Pasta</h3>
+                  <span>₹360</span>
+                </header>
+
+                <p>Creamy pasta, fresh mushrooms, herbs and parmesan.</p>
+
+                <span class="menu-tag">CHEF'S FAVOURITE</span>
+              </section>
+            </article>
+
+            <article class="menu-card">
+              <figure class="menu-image">
+                <img src="images/menu2.jpg" alt="Indian paneer dish" />
+              </figure>
+
+              <section class="menu-info" aria-labelledby="dish2-title">
+                <header class="menu-title">
+                  <h3 id="dish2-title">Smoky Paneer</h3>
+                  <span>₹420</span>
+                </header>
+
+                <p>Charred paneer, bold spices, rich gravy and fresh naan.</p>
+
+                <span class="menu-tag">HOUSE SPECIAL</span>
+              </section>
+            </article>
+
+            <article class="menu-card">
+              <figure class="menu-image">
+                <img src="images/menu3.jpg" alt="Freshly baked pizza" />
+              </figure>
+
+              <section class="menu-info" aria-labelledby="dish3-title">
+                <header class="menu-title">
+                  <h3 id="dish3-title">Ember Pizza</h3>
+                  <span>₹450</span>
+                </header>
+
+                <p>Thin crust, fresh veggies, melted cheese and house sauce.</p>
+
+                <span class="menu-tag">FRESH FROM THE OVEN</span>
+              </section>
+            </article>
+          </section>
+        </div>
+      </section>
+
+      <section
+        class="reviews section"
+        id="reviews"
+        aria-labelledby="feedback-title"
+      >
+        <div class="container">
+          <article class="feedback-box">
+            <header class="feedback-heading">
+              <span class="section-label">YOUR EXPERIENCE</span>
+
+              <h2 id="feedback-title">Enjoyed your visit?</h2>
+
+              <p>We'd love to hear a little feedback from you.</p>
+            </header>
+
+            <form class="feedback-form" aria-label="Customer feedback form">
+              <input
+                type="text"
+                name="customer-name"
+                placeholder="Your name"
+                aria-label="Your name"
+                autocomplete="name"
+                required
+              />
+
+              <select
+                name="customer-rating"
+                aria-label="Select your rating"
+                required
+              >
+                <option value="" disabled selected>Select rating</option>
+                <option value="5">★★★★★ Excellent</option>
+                <option value="4">★★★★☆ Very good</option>
+                <option value="3">★★★☆☆ Good</option>
+                <option value="2">★★☆☆☆ Fair</option>
+                <option value="1">★☆☆☆☆ Poor</option>
+              </select>
+
+              <textarea
+                name="customer-feedback"
+                placeholder="Write a short feedback..."
+                aria-label="Write your feedback"
+                rows="2"
+                required
+              ></textarea>
+
+              <button type="submit" class="feedback-submit">
+                Submit Feedback
+              </button>
+            </form>
+          </article>
+        </div>
+      </section>
+
+      <footer
+        class="contact section"
+        id="contact"
+        aria-label="Restaurant contact information"
+      >
+        <div class="container">
+          <section class="contact-main" aria-label="Contact details">
+            <section class="contact-brand" aria-label="About Ember House">
+              <a href="#home" class="logo" aria-label="Ember House home">
+                EMBER<span>HOUSE</span>
+              </a>
+
+              <p>
+                A place for good food,<br />
+                better conversations and happy moments.
+              </p>
+            </section>
+
+            <address class="contact-info">
+              <section class="contact-item" aria-label="Restaurant location">
+                <h3>VISIT US</h3>
+                <p>Connaught Place</p>
+                <p>New Delhi, India</p>
+              </section>
+
+              <section class="contact-item" aria-label="Opening hours">
+                <h3>OPEN DAILY</h3>
+                <p>12:00 PM - 11:00 PM</p>
+                <p>All days of the week</p>
+              </section>
+
+              <section class="contact-item" aria-label="Contact details">
+                <h3>GET IN TOUCH</h3>
+                <p>
+                  <a href="tel:+919876543210">+91 98765 43210</a>
+                </p>
+                <p>
+                  <a href="mailto:hello@emberhouse.in">hello@emberhouse.in</a>
+                </p>
+              </section>
+            </address>
+
+            <a class="contact-btn" aria-label="Call Ember House">
+              Let's talk
+            </a>
+          </section>
+
+          <section class="footer">
+            <p>
+              <small>© 2026 Ember House. Made with love & good food.</small>
+            </p>
+
+            <a href="#home" aria-label="Return to top of page">BACK TO TOP</a>
+          </section>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
