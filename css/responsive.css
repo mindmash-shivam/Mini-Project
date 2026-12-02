@@ -57,9 +57,9 @@
   }
 
   .nav-btn {
-    padding: 0.6rem 0.9rem;
-    font-size: 0.8rem;
-  }
+  position: static;
+  transform: none;
+}
 
   .menu-btn {
     display: flex;
@@ -178,11 +178,7 @@
     width: 100%;
   }
 
-  .menu-card:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
-    width: 50%;
-    justify-self: center;
-  }
+
 
   .menu-image {
     height: 200px;
@@ -331,14 +327,15 @@
   }
 
   .menu-grid {
-    flex-direction: column;
-    gap: 1.5rem;
-  }
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
 
   .menu-card {
-    flex: 1 1 100%;
-    width: 100%;
-  }
+  width: 100%;
+}
 
   .menu-image {
     height: 230px;
@@ -351,6 +348,11 @@
   .menu-title h3 {
     font-size: 1.05rem;
   }
+  .menu-card:last-child:nth-child(odd) {
+  width: 100%;
+  grid-column: auto;
+  justify-self: stretch;
+}
 
   .menu-info > p {
     font-size: 0.88rem;

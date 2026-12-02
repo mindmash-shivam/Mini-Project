@@ -88,6 +88,7 @@ textarea {
   justify-content: space-between;
   align-items: center;
   gap: 2rem;
+  position: relative;
 }
 
 .logo {
@@ -124,6 +125,9 @@ textarea {
   color: var(--text);
   font-size: 0.85rem;
   transition: background-color 0.3s ease;
+   position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
 }
 
 .nav-btn:hover {
